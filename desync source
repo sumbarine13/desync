@@ -1,0 +1,109 @@
+local _0x7261696e = game:GetService("\67\111\114\101\71\117\105")
+local _0x6e6574 = game:GetService("\82\101\112\108\105\99\97\116\101\100\83\116\111\114\97\103\101")
+local _0x72756e = game:GetService("\82\117\110\83\101\114\118\105\99\101")
+
+if _0x7261696e:FindFirstChild("\83\117\109\98\97\114\105\110\101\68\101\115\121\110\99") then 
+    _0x7261696e["\83\117\109\98\97\114\105\110\101\68\101\115\121\110\99"]:Destroy() 
+end
+
+local _0x1 = Instance.new("\83\101\114\101\101\110\71\117\105", _0x7261696e)
+_0x1.Name = "\83\117\109\98\97\114\105\110\101\68\101\115\121\110\99"
+
+local _0x2 = Instance.new("\70\114\97\109\101", _0x1)
+_0x2.Size = UDim2.new(0, 320, 0, 300)
+_0x2.Position = UDim2.new(0.5, -160, 0.4, 0)
+_0x2.BackgroundColor3 = Color3.fromRGB(10, 10, 15)
+_0x2.Active = true
+_0x2.Draggable = true
+
+local _0x3 = Instance.new("\85\73\83\116\114\111\107\101", _0x2)
+_0x3.Thickness = 3
+Instance.new("\85\73\67\111\114\110\101\114", _0x2)
+
+local _0x4 = Instance.new("\84\101\120\116\76\97\98\101\108", _0x2)
+_0x4.Size = UDim2.new(1, 0, 0, 40)
+_0x4.Text = "\83\85\77\66\65\82\73\78\69\39\83\32\68\69\83\89\78\67"
+_0x4.Font = Enum.Font.GothamBlack
+_0x4.TextSize = 18
+_0x4.BackgroundTransparency = 1
+
+local _0x5 = Instance.new("\83\99\114\111\108\108\105\110\103\70\114\97\109\101", _0x2)
+_0x5.Size = UDim2.new(0.9, 0, 0.4, 0)
+_0x5.Position = UDim2.new(0.05, 0, 0.15, 0)
+_0x5.BackgroundColor3 = Color3.new(0,0,0)
+_0x5.BorderSizePixel = 0
+Instance.new("\85\73\76\105\115\116\76\97\121\111\117\116", _0x5)
+
+local function _0x6(_0x7, _0x8)
+    local _0x9 = Instance.new("\84\101\120\116\76\97\98\101\108", _0x5)
+    _0x9.Size = UDim2.new(1, 0, 0, 18)
+    _0x9.Text = "\62\32" .. _0x7
+    _0x9.TextColor3 = _0x8 or Color3.new(1,1,1)
+    _0x9.Font = Enum.Font.Code
+    _0x9.TextSize = 12
+    _0x9.BackgroundTransparency = 1
+    _0x5.CanvasPosition = Vector2.new(0, 9999)
+end
+
+task.spawn(function()
+    while true do
+        local _0x10 = tick() % 5 / 5
+        local _0x11 = Color3.fromHSV(_0x10, 1, 1)
+        _0x3.Color = _0x11
+        _0x4.TextColor3 = _0x11
+        task.wait()
+    end
+end)
+
+local _0x12 = _0x6e6574:FindFirstChild("\80\97\99\107\97\103\101\115")
+local _0x13 = _0x12 and _0x12:FindFirstChild("\78\101\116")
+local _0x14 = _0x13 and _0x13:FindFirstChild("\82\70")
+local _0x15 = _0x14 and _0x14:FindFirstChild("\69\110\99\114\121\112\116\101\100\65\115\115\101\116\115\83\101\114\118\105\99\101")
+local _0x16 = _0x15 and _0x15:FindFirstChild("\76\111\97\100")
+
+local _0x17 = false
+local _0x18 = Instance.new("\84\101\120\116\66\117\116\116\111\110", _0x2)
+_0x18.Size = UDim2.new(0.9, 0, 0, 45)
+_0x18.Position = UDim2.new(0.05, 0, 0.6, 0)
+_0x18.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+_0x18.Text = "\68\69\83\89\78\67\32\71\72\79\83\84\58\32\79\70\70"
+_0x18.TextColor3 = Color3.new(1, 1, 1)
+_0x18.Font = Enum.Font.GothamBold
+Instance.new("\85\73\67\111\114\110\101\114", _0x18)
+
+local _0x19 = false
+local _0x20 = Instance.new("\84\101\120\116\66\117\116\116\111\110", _0x2)
+_0x20.Size = UDim2.new(0.9, 0, 0, 45)
+_0x20.Position = UDim2.new(0.05, 0, 0.8, 0)
+_0x20.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+_0x20.Text = "\65\82\69\65\32\78\85\75\69\58\32\79\70\70"
+_0x20.TextColor3 = Color3.new(1, 1, 1)
+_0x20.Font = Enum.Font.GothamBold
+Instance.new("\85\73\67\111\114\110\101\114", _0x20)
+
+_0x18.MouseButton1Click:Connect(function()
+    _0x17 = not _0x17
+    _0x18.Text = _0x17 and "\71\72\79\83\84\32\65\67\84\73\86\69" or "\68\69\83\89\78\67\32\71\72\79\83\84\58\32\79\70\70"
+    _0x6(_0x17 and "\68\69\83\89\78\67\32\79\78" or "\82\69\65\76\73\71\78\73\78\71", _0x17 and Color3.new(0,0.5,1) or Color3.new(1,0,0))
+end)
+
+_0x20.MouseButton1Click:Connect(function()
+    _0x19 = not _0x19
+    _0x20.Text = _0x19 and "\78\85\75\73\78\71\46\46\46" or "\65\82\69\65\32\78\85\75\69\58\32\79\70\70"
+    _0x6(_0x19 and "\78\85\75\69\32\79\78" or "\78\85\75\69\32\79\70\70", _0x19 and Color3.new(1,1,0) or Color3.new(1,0,0))
+end)
+
+_0x72756e.Heartbeat:Connect(function()
+    if _0x16 then
+        if _0x17 then
+            _0x16:InvokeServer("\57\57\57\57\57\57\57\57\57")
+        end
+        if _0x19 then
+            for _ = 1, 5 do
+                task.spawn(function() _0x16:InvokeServer("\78\65\78") end)
+            end
+        end
+    end
+end)
+
+_0x6("\83\121\115\116\101\109\32\82\101\97\100\121", Color3.new(1,1,1))
